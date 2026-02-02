@@ -1,0 +1,15 @@
+[project]
+name = "recsys-hw1"
+version = "0.1.0"
+description = "hw Serov"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "jupyter>=1.1.1",
+    "matplotlib>=3.10.8",
+    "pandas>=2.3.3",
+    "scikit-learn>=1.7.2",
+    "scikit-surprise>=1.1.4",
+    "seaborn>=0.13.2",
+    "tqdm>=4.67.1",
+]
